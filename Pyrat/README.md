@@ -156,7 +156,7 @@ The old source showed endpoint logic and a shell function. The code checked for 
 
 I first tried the word `shell` against port 8000. That gave me a shell, but the shell was still `www-data`. So I kept looking for the real admin path.
 
-To find more endpoints, I had chatGPT help me write a short Python socket fuzzer. The script sent one word per connection and printed any reply that did not match the normal Python syntax error.
+To find more endpoints, I wrote a short Python socket fuzzer. The script sent one word per connection and printed any reply that did not match the normal Python syntax error.
 
 The fuzzer found one result that mattered.
 
